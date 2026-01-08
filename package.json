@@ -1,0 +1,9 @@
+{
+  "name": "happy-pm-test-fixture",
+  "version": "1.0.0",
+  "description": "Test fixture repository for happy-pm integration tests",
+  "type": "module",
+  "scripts": {
+    "start": "node src/api/index.js"
+  }
+}
